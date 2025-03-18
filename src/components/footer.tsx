@@ -5,7 +5,7 @@ export default function Footer() {
         <div className="row align-items-center justify-content-lg-between">
           <div className="col-lg-6 mb-lg-0 mb-4">
             <div className="copyright text-center text-sm text-muted text-lg-start">
-              Copyright ©{" "}
+              2025
               <script>document.write(new Date().getFullYear())</script>
               &nbsp;Astro Ecommerce by 
               <a
@@ -13,7 +13,7 @@ export default function Footer() {
                 className="text-dark ms-1"
                 target="_blank"
               >
-                Creative Tim
+                E-commerce
               </a>
               .
             </div>
@@ -26,7 +26,7 @@ export default function Footer() {
                   className="nav-link text-sm text-muted"
                   target="_blank"
                 >
-                  Creative Tim
+                  Upqroo
                 </a>
               </li>
               <li className="nav-item">

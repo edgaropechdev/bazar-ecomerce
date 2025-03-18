@@ -47,7 +47,7 @@ export default function ProductOverview({
           }
 
           <form action="" method="post">
-            {(price.length != 0) && 
+            {(Array.isArray(price) && price.length != 0) && 
               <div className="d-flex">
                 <h3 className="font-weight-normal">${price.toLocaleString()}</h3>
                 <input className="opacity-0" defaultValue={price} />
